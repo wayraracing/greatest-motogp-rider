@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Who Is the Greatest MotoGP Rider of All Time? A Quantitative Assessment of Agostini, Rossi and Márquez"
+authors:
+  - name: "Wayra Racing"
+date-released: 2026-12-07
+doi: 10.5281/zenodo.24914969
+url: "https://www.wayraracing.com/resources"
+license: CC-BY-4.0
+type: article

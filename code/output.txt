@@ -1,0 +1,31 @@
+C1 duels: {'Agostini': 57.1, 'Rossi': 60.1, 'Marquez': 77.6}
+C1 duels (won/total): {'Rossi': (193, 321), 'Marquez': (152, 196)}
+C3 mean distinct winners: {'Agostini': 3.0, 'Rossi': 4.286, 'Marquez': 5.875}
+
+Table 2 (scores 0-10)
+C1                                Agostini  7.37  Rossi  7.75  Marquez 10.00   -> Marquez
+C2                                Agostini 10.00  Rossi  4.57  Marquez  6.77   -> Agostini
+C3                                Agostini  5.11  Rossi  7.29  Marquez 10.00   -> Marquez
+C4                                Agostini 10.00  Rossi  7.71  Marquez  7.68   -> Agostini
+C5                                Agostini  6.42  Rossi  8.08  Marquez  7.95   -> Rossi
+INDEX                             Agostini  7.99  Rossi  6.92  Marquez  8.64   -> Marquez
+
+Table 3 (scenarios)
+Equal weights                     Agostini  7.78  Rossi  7.08  Marquez  8.48   -> Marquez
+Without C1                        Agostini  8.32  Rossi  6.47  Marquez  7.91   -> Agostini
+Without C2                        Agostini  7.32  Rossi  7.70  Marquez  9.26   -> Marquez
+Without C3                        Agostini  8.49  Rossi  6.85  Marquez  8.40   -> Agostini
+Without C4                        Agostini  7.63  Rossi  6.78  Marquez  8.81   -> Marquez
+Without C5                        Agostini  8.16  Rossi  6.79  Marquez  8.71   -> Marquez
+Agostini with 119 starts          Agostini  7.99  Rossi  6.82  Marquez  8.50   -> Marquez
+Agostini duels = 70%              Agostini  8.57  Rossi  6.92  Marquez  8.64   -> Marquez
+Agostini duels = 80%              Agostini  8.91  Rossi  6.83  Marquez  8.53   -> Agostini
+
+Dominance weight at which Agostini ties Marquez: 0.376
+Agostini teammate ratio at which he ties Marquez: 0.716
+Monte Carlo flat Dirichlet Dir(1,...,1): Agostini 29573 (29.57%), Rossi 7 (0.01%), Marquez 70420 (70.42%)
+Monte Carlo near base weights Dir(20*w0): Agostini 16686 (16.69%), Rossi 0 (0.00%), Marquez 83314 (83.31%)
+Only C4 40% and C5 60%            Agostini  7.85  Rossi  7.93  Marquez  7.84   -> Rossi
+
+Without the 2026 title            Agostini  8.06  Rossi  7.00  Marquez  8.59   -> Marquez
+Weighted (p = 2/3)                Agostini  8.01  Rossi  6.94  Marquez  8.62   -> Marquez
